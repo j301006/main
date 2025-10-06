@@ -2,3 +2,4 @@ Welcome to git Practical session
 version-1 added introduction section
 version-2 added list of topics
 version-3 added conclusion
+BUG: the output is incorrect!
