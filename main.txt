@@ -1,2 +1,3 @@
 Welcome to git Practical session
 version-1 added introduction section
+version-2 added list of topics
